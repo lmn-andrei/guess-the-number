@@ -19,6 +19,6 @@ if(i>3):
     print("You lose. The number was " + str(s))
 
 if(n==s and i<=3):
-    print("You guessed in" + str(i) + " tries")
+    print("You guessed in " + str(i) + " tries")
 
 
